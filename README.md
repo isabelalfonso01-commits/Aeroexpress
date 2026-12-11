@@ -12,7 +12,7 @@ Ambas fuentes se enlazan por `entrega_id`.
 | Isabel Botana García | 2 y Anexo A | `sql/01_ddl.sql`, `sql/03_consultas.sql`, carga y capturas en Neon |
 | Hugo Encinas Domínguez | 3, ficha 1 y Anexo B | `mongo/*.js`, carga y capturas en Atlas |
 | Guillermo García Comesaña | 4 y fichas 2 a 4 | `src/lago.py` (bronze, silver, gold), figuras de arquitectura |
-| Pablo Vales-Villamarín Barcón | 5 y Anexo C | `src/generar_datos.py`, `src/preguntas.py`, `run.py` |
+| Pablo Vales-Villamarín Barcon | 5 y Anexo C | `src/generar_datos.py`, `src/preguntas.py`, `run.py` |
 
 Los ficheros se subieron al repositorio desde la cuenta de Isabel Alfonso (coordinación del repositorio);
 la autoría de cada parte es la de esta tabla.
