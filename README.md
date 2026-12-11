@@ -4,7 +4,18 @@ Proyecto final de **Bases de Datos y Big Data** (UIE, curso 2026-27). AeroExpres
 que reparte pedidos pequeños con drones desde tres bases del área de Vigo. Los pedidos, pagos y
 entregas viven en PostgreSQL; cada vuelo genera telemetría GPS e incidencias que van a MongoDB y al lago.
 Ambas fuentes se enlazan por `entrega_id`.
+## Reparto del trabajo
 
+| Miembro | Secciones de la memoria | Partes del prototipo |
+|---|---|---|
+| Isabel Alfonso Sánchez | 1, 7 y Anexo D | README, supuesto de volumen, coordinación del repositorio |
+| Isabel Botana García | 2 y Anexo A | `sql/01_ddl.sql`, `sql/03_consultas.sql`, carga y capturas en Neon |
+| Hugo Encinas Domínguez | 3, ficha 1 y Anexo B | `mongo/*.js`, carga y capturas en Atlas |
+| Guillermo García Comesaña | 4 y fichas 2 a 4 | `src/lago.py` (bronze, silver, gold), figuras de arquitectura |
+| Pablo Vales-Villamarín Barcón | 5 y Anexo C | `src/generar_datos.py`, `src/preguntas.py`, `run.py` |
+
+Los ficheros se subieron al repositorio desde la cuenta de Isabel Alfonso (coordinación del repositorio);
+la autoría de cada parte es la de esta tabla.
 ## Requisitos
 
 - Python 3.10 o posterior (probado con 3.14)
